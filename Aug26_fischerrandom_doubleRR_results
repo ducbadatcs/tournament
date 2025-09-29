@@ -1,0 +1,42 @@
+Rank Name                          Elo     +/-   Games    Wins  Losses   Draws   Points   Score    Draw 
+   1 Stockfish (uci)               191     189       8       4       0       4      6.0   75.0%   50.0% 
+   2 dragon-linux-avx2 (uci)        89     190       8       3       1       4      5.0   62.5%   50.0% 
+   3 RubiChess (uci)                 0     125       8       1       1       6      4.0   50.0%   75.0% 
+   4 komodo-14.1-linux-bmi2 (uci)    -137     241       8       1       4       3      2.5   31.3%   37.5% 
+   5 Fairy-Stockfish (uci)        -137     241       8       1       4       3      2.5   31.3%   37.5% 
+
+SPRT: llr 0 (0.0%), lbound -inf, ubound inf
+20 of 20 games finished.
+
+Player: dragon-linux-avx2 (uci)
+   "Draw by 3-fold repetition": 2
+   "Draw by fifty moves rule": 2
+   "Loss: Black mates": 1
+   "Win: Black makes an illegal move: e1g1": 1
+   "Win: White makes an illegal move: e8g8": 1
+   "Win: White mates": 1
+Player: Fairy-Stockfish (uci)
+   "Draw by 3-fold repetition": 2
+   "Draw by fifty moves rule": 1
+   "Loss: Black makes an illegal move: e1g1": 1
+   "Loss: Black mates": 1
+   "Loss: White makes an illegal move: e8g8": 1
+   "Loss: White mates": 1
+   "Win: Black mates": 1
+Player: komodo-14.1-linux-bmi2 (uci)
+   "Draw by 3-fold repetition": 2
+   "Draw by fifty moves rule": 1
+   "Loss: Black mates": 2
+   "Loss: White mates": 2
+   "Win: Black mates": 1
+Player: RubiChess (uci)
+   "Draw by 3-fold repetition": 2
+   "Draw by fifty moves rule": 4
+   "Loss: White mates": 1
+   "Win: Black mates": 1
+Player: Stockfish (uci)
+   "Draw by 3-fold repetition": 4
+   "Win: Black mates": 1
+   "Win: White mates": 3
+
+damn odds are a lot closer under 15 + 10
